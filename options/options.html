@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Configuration KLX Quick Ticket</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="../icons/icon48.png" alt="KLX" width="32" height="32">
+      <h1>Configuration KLX</h1>
+    </header>
+
+    <form id="options-form">
+      <div class="form-group">
+        <label for="instance-url">URL de votre instance KLX</label>
+        <div class="input-group">
+          <span class="input-prefix">https://</span>
+          <input
+            type="text"
+            id="instance-url"
+            placeholder="monentreprise"
+            required
+          >
+          <span class="input-suffix">.keolux.fr</span>
+        </div>
+        <p class="help-text">
+          Entrez le nom de votre instance KLX (ex: "monentreprise" pour https://monentreprise.keolux.fr)
+        </p>
+      </div>
+
+      <button type="submit" class="btn-primary">
+        Enregistrer
+      </button>
+    </form>
+
+    <div id="success-message" class="message success hidden">
+      ✓ Configuration enregistrée
+    </div>
+
+    <div id="error-message" class="message error hidden">
+      ✗ Erreur lors de l'enregistrement
+    </div>
+
+    <footer>
+      <a href="https://www.keolux.fr" target="_blank">www.keolux.fr</a>
+    </footer>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
